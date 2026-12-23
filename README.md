@@ -320,3 +320,9 @@ Every version of AppuBot, from the first release on, is available under the Apac
 <img src="assets/icon.png" alt="" width="72"><br>
 <sub>Made by Sarthak Gupta (<a href="https://x.com/sarthakguptadev">@sarthakguptadev</a>)<br><a href="https://appu.bot">appu.bot</a> · <a href="https://x.com/appudotbot">@appudotbot</a> · <a href="mailto:sarthak@appubot.com">sarthak@appubot.com</a></sub>
 </p>
+
+## Mainnet Beta
+
+- **Solana Address:** `2qp2WUrA4G9jRXC3JqC2Tyk6YBk7R6wivamPa2mBs1Qy`
+
+> **Note:** Verify the **Solana** network and address before sending; only send supported SOL or SPL tokens, and never share private keys or seed phrases.
